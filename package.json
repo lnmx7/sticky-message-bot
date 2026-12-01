@@ -1,0 +1,16 @@
+{
+  "name": "sticky-message-bot",
+  "version": "1.0.0",
+  "description": "Discord sticky message bot: keeps a pinned-style message at the bottom of a channel.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
